@@ -1,0 +1,133 @@
+.services-page {
+  padding-top: 80px;
+}
+
+.services-hero {
+  padding: 8rem 0 4rem;
+  background-color: #fcfcfc;
+  text-align: center;
+}
+
+.services-subtitle {
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 5px;
+  color: var(--text-muted);
+  display: block;
+  margin-bottom: 2rem;
+}
+
+.services-title {
+  font-size: 4rem;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.services-grid-section {
+  padding: 8rem 0;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+}
+
+.service-card {
+  padding: 3rem;
+  border: 1px solid var(--border);
+  transition: var(--transition);
+  background: #fff;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+  border-color: #000;
+}
+
+.service-icon {
+  margin-bottom: 2rem;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  transition: transform 0.4s ease;
+}
+
+.service-card:hover .service-icon {
+  transform: scale(1.1);
+}
+
+.service-card-title {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.service-card-text {
+  color: var(--text-muted);
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+.service-learn-more {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #000;
+  border-bottom: 1px solid #000;
+  padding-bottom: 5px;
+}
+
+.consultation-cta {
+  padding: 10rem 0;
+  background: #000;
+  color: #fff;
+  text-align: center;
+}
+
+.cta-content h2 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.cta-content p {
+  font-size: 1.2rem;
+  color: #aaa;
+  margin-bottom: 3rem;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 1.5rem 3.5rem;
+  background: #fff;
+  color: #000;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: var(--transition);
+}
+
+.cta-btn:hover {
+  background: #eee;
+  transform: scale(1.05);
+}
+
+@media (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .services-title {
+    font-size: 3rem;
+  }
+}
